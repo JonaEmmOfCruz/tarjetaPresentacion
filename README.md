@@ -1,4 +1,4 @@
-# Proyecto Lorem y clon de generador
+# Proyecto Tarjeta personal
 
 <div align="justify">
     <h4>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi tarjeta personal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="personalCard">
+            <div class="card-header">
+                <div class="avatar-container">
+                    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Aneka" alt="Avatar personal" class="avatar">
+                </div>
+                <h1 class="name">Jonathan E. De La Cruz C.</h1>
+                <p class="title">Desarrollador Web</p>
+            </div>
+
+            <div class="card-body">
+                <p class="description">
+                    Estudiante apasionado por la tecnología y el diseño web. 
+                    Me encanta crear experiencias digitales únicas y funcionales. 
+                    Actualmente explorando el mundo del desarrollo frontend.
+                </p>
+
+                <div class="interests-section" id="interestsSection">
+                    <h2>Intereses</h2>
+                    <ul class="interests-list">
+                        <li>Programación</li>
+                        <li>Crear Música</li>
+                        <li>Tecnología</li>
+                        <li>Viajes</li>
+                    </ul>
+                </div>
+
+                <div class="favorite-link">
+                    <h2>Enlace favorito</h2>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                        GitHub - Mi espacio de código
+                    </a>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <button class="theme-btn" id="themeToggle">Cambiar tema</button>
+                <button class="toggle-btn" id="toggleInterests">Mostrar/Ocultar intereses</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
